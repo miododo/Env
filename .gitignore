@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+
+# runtime outputs
+integrated_runtime/uploads/*
+integrated_runtime/exports/*
+integrated_runtime/history/*
+!integrated_runtime/uploads/.gitkeep
+!integrated_runtime/exports/.gitkeep
+!integrated_runtime/history/.gitkeep
+
+# secrets
+.env
+*.key
+*.pem
+
+# builds
+build/
+dist/
+*.spec.bak
+
+# logs
+*.log
+*_stdout.txt
+*_stderr.txt
